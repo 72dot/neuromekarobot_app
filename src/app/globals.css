@@ -1,16 +1,18 @@
 @import "tailwindcss";
 
 @font-face {
-  font-family: 'SCDream';
-  src: url('https://72dot.com/viewer/fonts/SCDream4.woff2') format('woff2');
+  font-family: 'IBM Plex Sans KR';
   font-style: normal;
+  font-display: swap;
+  src: url('https://gstatic.com') format('truetype');
 }
 
 @font-face {
-  font-family: 'SCDream';
-  font-weight: bold;
-  src: url('https://72dot.com/viewer/fonts/SCDream7.woff2') format('woff2');
+  font-family: 'IBM Plex Sans KR';
   font-style: normal;
+  font-weight: bold;
+  font-display: swap;
+  src: url('https://gstatic.com') format('truetype');
 }
 
 @theme {
@@ -32,7 +34,7 @@
 body {
   margin: 0;
   overflow: hidden;
-  font-family: "SCDream", sans-serif;
+  font-family: "IBM Plex Sans KR", sans-serif;
   font-style: normal;
   background-color: var(--color-bg);
   /* User-requested rules to prevent zooming and selections */
