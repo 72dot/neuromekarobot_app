@@ -4,10 +4,10 @@ import "./globals.css";
 import Script from "next/script";
 
 export const metadata: Metadata = {
-  title: "NEUROMEKA | ROBOT VIEWER",
-  description: "Neuromeka : Gyro Interaction System",
+  title: "INOVANCE | ROBOT VIEWER",
+  description: "INOVANCE : Gyro Interaction System",
   icons: {
-    icon: "https://72dot.com/viewer/img/neuromeka_symbol.svg",
+    icon: "https://72dot.com/viewer/img/inovance_symbol.svg",
   },
 };
 
@@ -27,9 +27,6 @@ export default function RootLayout({
   return (
     <html lang="ko">
       <head>
-        <link rel="preconnect" href="https://fonts.googleapis.com" />
-        <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
-        <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;700&display=swap" rel="stylesheet" />
         <Script src="https://cdn.jsdelivr.net/npm/@mediapipe/camera_utils/camera_utils.js" strategy="beforeInteractive" />
         <Script src="https://cdn.jsdelivr.net/npm/@mediapipe/control_utils/control_utils.js" strategy="beforeInteractive" />
         <Script src="https://cdn.jsdelivr.net/npm/@mediapipe/face_mesh/face_mesh.js" strategy="beforeInteractive" />

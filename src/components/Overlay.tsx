@@ -80,7 +80,7 @@ export default function Overlay() {
               </span>
             </div>
             <p className="text-[11px] text-gray font-medium mt-1 truncate">
-              Neuromeka : Gyro Interaction System
+              INOVANCE : Gyro Interaction System
             </p>
           </div>
         </header>
@@ -90,7 +90,7 @@ export default function Overlay() {
           aria-label="조작 가이드"
           className="w-full bg-white/85 rounded-[26px] p-4 border-white/30 shadow-[0_8px_32px_rgba(0,0,0,0.1),_inset_0_1px_0_rgba(255,255,255,0.5)] flex flex-col gap-2"
         >
-          <img src="/img/neuromeka_guide.svg" alt="조작 가이드" className="h-24 w-auto mx-auto my-1" />
+          <img src="/img/inovance_guide.svg" alt="조작 가이드" className="h-24 w-auto mx-auto my-1" />
           {GUIDE_ITEMS.map((item) => (
             <div
               key={item.label}

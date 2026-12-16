@@ -2,9 +2,9 @@ import ClientViewer from '@/components/ClientViewer';
 import { Metadata } from 'next';
 
 export const metadata: Metadata = {
-  title: 'NEUROMEKA | ROBOT VIEWER',
+  title: 'INOVANCE | ROBOT VIEWER',
   icons: {
-    icon: 'https://72dot.com/viewer/img/neuromeka_symbol.svg',
+    icon: 'https://72dot.com/viewer/img/inovance_symbol.svg',
   },
 };
 

@@ -1,18 +1,9 @@
 @import "tailwindcss";
 
 @font-face {
-  font-family: 'IBM Plex Sans KR';
-  font-style: normal;
-  font-display: swap;
-  src: url('https://gstatic.com') format('truetype');
-}
-
-@font-face {
-  font-family: 'IBM Plex Sans KR';
-  font-style: normal;
-  font-weight: bold;
-  font-display: swap;
-  src: url('https://gstatic.com') format('truetype');
+    font-family: 'Pretendard';
+    src: url('https://72dot.com/viewer/fonts/Pretendard.woff2') format('woff2');
+    font-style: normal;
 }
 
 @theme {
@@ -34,7 +25,7 @@
 body {
   margin: 0;
   overflow: hidden;
-  font-family: "IBM Plex Sans KR", sans-serif;
+  font-family: "Pretendard", sans-serif;
   font-style: normal;
   background-color: var(--color-bg);
   /* User-requested rules to prevent zooming and selections */
