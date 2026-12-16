@@ -74,7 +74,7 @@ export default function Overlay() {
           </div>
           <div className="flex flex-col text-left min-w-0">
             <div className="flex items-center gap-2">
-              <h2 className="text-2xl font-black tracking-tight text-blue leading-none">How to Use</h2>
+              <h2 className="text-2xl font-bold tracking-tight text-blue leading-none">How to Use</h2>
               <span className="inline-flex items-center px-2 py-0.5 rounded-full text-[10px] font-bold tracking-wider uppercase bg-primary/10 text-primary shrink-0">
                 User Guide
               </span>
@@ -102,7 +102,7 @@ export default function Overlay() {
               <div className="flex flex-col text-left min-w-0 flex-1">
                 <div className="flex items-center gap-1.5">
                   <span className="w-1.5 h-1.5 rounded-full bg-primary shrink-0" />
-                  <span className="text-[11px] font-black tracking-wider text-blue uppercase">
+                  <span className="text-[11px] font-bold tracking-wider text-blue uppercase">
                     {item.label}
                   </span>
                 </div>

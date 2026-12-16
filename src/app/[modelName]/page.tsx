@@ -8,7 +8,7 @@ export const metadata: Metadata = {
   },
 };
 
-export default async function Page(props: { params: Promise<{ modelName: string }> | { modelName: string } }) {
+export default async function Page(props: { params: Promise<{ modelName: string }> }) {
   const params = await props.params;
 
   return (
