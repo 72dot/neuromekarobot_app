@@ -31,8 +31,8 @@ export default function Header() {
 
   return (
     <div id="neuromeka-logo" className="flex items-center absolute top-[0] left-[20px] pointer-events-none z-[100] h-[60px]">
-      <img src="/img/neuromeka_logo.svg" className="h-[14px]" alt="NEUROMEKA" />
-      <span ref={titleRef} id="model-title" className="mt-[2px] ml-[10px] text-[1.65rem] font-bold text-[var(--color-primary)] relative top-[0]"></span>
+      <img src="/img/neuromeka_logo.svg" className="h-[12px]" alt="NEUROMEKA" />
+      <span ref={titleRef} id="model-title" className="ml-[10px] text-[1.65rem] font-bold text-[var(--color-primary)] relative top-[0]"></span>
     </div>
   );
 }
