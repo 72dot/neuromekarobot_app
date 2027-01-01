@@ -30,8 +30,8 @@ export default function Header() {
   }, [isStarted, configTitle]);
 
   return (
-    <div id="inovance-logo" className="flex items-center absolute top-0 left-[20px] pointer-events-none z-[100] h-[60px]">
-      <img src="/img/inovance_logo.svg" className="h-[18px]" alt="INOVANCE" />
+    <div id="neuromeka-logo" className="flex items-center absolute top-0 left-[20px] pointer-events-none z-[100] h-[60px]">
+      <img src="/img/neuromeka_logo.svg" className="h-[18px]" alt="NEUROMEKA" />
       <span ref={titleRef} id="model-title" className="m-0 ml-[10px] text-[1.65rem] font-bold text-[var(--color-primary)] relative top-[0]"></span>
     </div>
   );

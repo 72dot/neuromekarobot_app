@@ -4,10 +4,10 @@ import "./globals.css";
 import Script from "next/script";
 
 export const metadata: Metadata = {
-  title: "INOVANCE | ROBOT VIEWER",
-  description: "INOVANCE : Gyro Interaction System",
+  title: "NEUROMEKA | ROBOT VIEWER",
+  description: "NEUROMEKA : Gyro Interaction System",
   icons: {
-    icon: "https://72dot.com/viewer/img/inovance_symbol.svg",
+    icon: "https://72dot.com/viewer/img/neuromeka_symbol.svg",
   },
 };
 
